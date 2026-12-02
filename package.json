@@ -1,1 +1,23 @@
-
+{
+  "name": "yarn-safety-path",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://YOURUSERNAME.github.io/yarn-safety-path",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.453.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.2",
+    "gh-pages": "^6.1.1",
+    "tailwindcss": "^3.4.15",
+    "vite": "^5.4.8"
+  }
+}
