@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://YOURUSERNAME.github.io/yarn-safety-path",
+  "homepage": "https://stanleyf22.github.io/yarn-safety-path",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
